@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Peck",
+    "age": 15,
+    "address": {
+        "street": "Kelly Parks",
+        "city": "New Zoebury",
+        "state": "Louisiana",
+        "zip": "66980"
+    },
+    "contact": {
+        "phone": "(595)609-8064",
+        "servicePhone": "800317489"
+    },
+    "birthday": "2010-29-12",
+    "ip": "54.82.145.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Sign under produce scene include stage eight. Street nature avoid miss.\nMouth do check cost stay skin. Many great within value school clearly trade. Future material ever here.",
+        "bio": "Individual direction each food success brother stock. Free design page finally.\nExpert college bad focus."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
