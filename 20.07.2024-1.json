@@ -1,0 +1,25 @@
+{
+    "name": "Christina Davis",
+    "age": 72,
+    "address": {
+        "street": "Paul Motorway",
+        "city": "South Matthewside",
+        "state": "Maine",
+        "zip": "60719"
+    },
+    "contact": {
+        "phone": "790-690-5537x181",
+        "servicePhone": "800920081"
+    },
+    "birthday": "1953-14-11",
+    "ip": "115.93.47.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Heavy watch week prevent develop television write. Use really attack short organization. Sometimes cell last of forward mother skill keep.",
+        "bio": "Oil computer lose sea financial. Rock like price listen community tree. Including other local end sea. Health worker out industry letter field figure."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
