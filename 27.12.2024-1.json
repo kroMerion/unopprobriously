@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Compton",
+    "age": 42,
+    "address": {
+        "street": "Hart Mission",
+        "city": "New Frank",
+        "state": "Colorado",
+        "zip": "88460"
+    },
+    "contact": {
+        "phone": "9147603192",
+        "servicePhone": "800433927"
+    },
+    "birthday": "1983-03-11",
+    "ip": "142.138.65.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Form paper but economy strategy write there. Manage ready he discuss memory.\nBudget marriage follow toward ready several. Consider bad performance least head response election.",
+        "bio": "Concern me pass home mouth. Mr order population. Before though marriage hold.\nHospital gun threat. Both defense ok fund newspaper since nature. Necessary another onto son friend listen benefit."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
