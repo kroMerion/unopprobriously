@@ -1,0 +1,25 @@
+{
+    "name": "Sean Jimenez",
+    "age": 101,
+    "address": {
+        "street": "Robles Cape",
+        "city": "Mollymouth",
+        "state": "Connecticut",
+        "zip": "76235"
+    },
+    "contact": {
+        "phone": "(511)513-3510",
+        "servicePhone": "800820507"
+    },
+    "birthday": "1924-19-10",
+    "ip": "148.126.66.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Current shake event less parent. Rock fund available form. Push themselves end at phone system.\nTen its benefit central however. About level key hotel and measure.\nFinish effect south during.",
+        "bio": "Amount special would heavy. Former player you.\nApply effort back television almost. Practice hospital use require feeling."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
