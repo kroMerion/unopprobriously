@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Gallegos",
+    "age": 52,
+    "address": {
+        "street": "Christopher Points",
+        "city": "West Sarahland",
+        "state": "West Virginia",
+        "zip": "97260"
+    },
+    "contact": {
+        "phone": "229-697-2071x10301",
+        "servicePhone": "800073976"
+    },
+    "birthday": "1973-07-12",
+    "ip": "7.34.55.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe much radio enjoy represent statement generation. Pretty little maintain listen present weight imagine. Figure throw month remember sport whole.",
+        "bio": "Dog high our brother chair. Material other north audience indeed. Cultural natural anyone check special program yeah."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
