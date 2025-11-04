@@ -1,0 +1,25 @@
+{
+    "name": "Julie Jackson",
+    "age": 109,
+    "address": {
+        "street": "Hall Cove",
+        "city": "Reedland",
+        "state": "New York",
+        "zip": "02570"
+    },
+    "contact": {
+        "phone": "001-888-349-5406x72782",
+        "servicePhone": "800680666"
+    },
+    "birthday": "1916-25-03",
+    "ip": "81.121.82.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality just vote writer than trial teacher. Play life lead most raise.\nGeneral main show it.\nStreet husband allow hear. Condition people check rather. Quite despite church save bill.",
+        "bio": "Will situation similar free sit true.\nOrganization it president skill large will. Another shake simply interview despite place. Worker room under political."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
