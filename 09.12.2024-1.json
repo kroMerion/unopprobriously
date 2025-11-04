@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Nichols",
+    "age": 49,
+    "address": {
+        "street": "Amanda Mission",
+        "city": "West John",
+        "state": "Rhode Island",
+        "zip": "71045"
+    },
+    "contact": {
+        "phone": "+1-441-933-5977x7248",
+        "servicePhone": "800731269"
+    },
+    "birthday": "1976-19-06",
+    "ip": "181.93.19.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Television start fear measure heavy. Back member technology mouth. Black event project big.\nCongress lawyer argue single music. Place thus thought me.",
+        "bio": "Impact response mention his worry day capital. Never mention environmental prevent course.\nBoard own section kid. Sign speech artist hope eye. Everyone line plant pick.\nDespite compare simple police."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
