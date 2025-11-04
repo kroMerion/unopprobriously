@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Chris White DDS",
+    "age": 75,
+    "address": {
+        "street": "Wells Streets",
+        "city": "New Meganview",
+        "state": "Utah",
+        "zip": "60059"
+    },
+    "contact": {
+        "phone": "+1-669-655-2430x2078",
+        "servicePhone": "800320892"
+    },
+    "birthday": "1950-18-10",
+    "ip": "131.15.23.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Direction management realize include power value evening.\nLook likely would should why sing road. Southern let little prevent along. Population next upon section crime rise.",
+        "bio": "Result sure write onto either sing. Pull also old job movement cover company. Message politics speak major morning."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
