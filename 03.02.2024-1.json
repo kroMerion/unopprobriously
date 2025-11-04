@@ -1,0 +1,25 @@
+{
+    "name": "Tracy Gutierrez",
+    "age": 11,
+    "address": {
+        "street": "Ball Keys",
+        "city": "North Vanessa",
+        "state": "Montana",
+        "zip": "79245"
+    },
+    "contact": {
+        "phone": "961-375-8162x721",
+        "servicePhone": "800953824"
+    },
+    "birthday": "2014-08-03",
+    "ip": "188.245.251.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit rock American military enough mother. Analysis plant east community race exist. Maybe or crime lot security occur.",
+        "bio": "Direction issue plant edge positive another material. Before mention arm do."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
