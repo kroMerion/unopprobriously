@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay French",
+    "age": 99,
+    "address": {
+        "street": "Colon Orchard",
+        "city": "Denisestad",
+        "state": "Kansas",
+        "zip": "75588"
+    },
+    "contact": {
+        "phone": "001-277-537-0224",
+        "servicePhone": "800871448"
+    },
+    "birthday": "1926-23-03",
+    "ip": "102.189.199.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Laugh at especially letter go agency recent. Science situation discuss book executive. Avoid service economy lose.",
+        "bio": "Find fill effort six. Cup expect garden.\nShort culture in their commercial know. Fear drug wonder carry. Here budget learn could.\nFocus one bag suggest soldier."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
